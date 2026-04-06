@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tech Conference 2026</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #0a0f1c;
+            color: white;
+        }
+
+        /* NAVBAR */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            padding: 20px 50px;
+            background: #0f172a;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav a {
+            color: white;
+            margin-left: 20px;
+            text-decoration: none;
+        }
+
+        /* HERO */
+        header {
+            text-align: center;
+            padding: 120px 20px;
+            background: linear-gradient(to right, #2563eb, #7c3aed);
+        }
+
+        header h1 {
+            font-size: 50px;
+        }
+
+        header button {
+            padding: 15px 30px;
+            background: black;
+            color: white;
+            border: none;
+            margin-top: 20px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* SECTION */
+        section {
+            padding: 60px;
+            text-align: center;
+        }
+
+        /* SPEAKERS */
+        .cards {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #1e293b;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 15px;
+            width: 250px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* SCHEDULE */
+        .timeline {
+            max-width: 600px;
+            margin: auto;
+            text-align: left;
+        }
+
+        .event {
+            background: #1e293b;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <h2>🚀 TechConf</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Speakers</a>
+        <a href="#">Schedule</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header>
+    <h1>Tech Conference 2026</h1>
+    <p>Learn Cloud | AI | DevOps</p>
+    <button>Register Now</button>
+</header>
+
+<!-- SPEAKERS -->
+<section>
+    <h2>🎤 Speakers</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/250">
+            <h3>AWS Expert</h3>
+            <p>Cloud Architecture</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250">
+            <h3>AI Engineer</h3>
+            <p>Machine Learning</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250">
+            <h3>DevOps Engineer</h3>
+            <p>CI/CD Pipelines</p>
+        </div>
+    </div>
+</section>
+
+<!-- SCHEDULE -->
+<section>
+    <h2>📅 Schedule</h2>
+
+    <div class="timeline">
+        <div class="event">Day 1: AWS & Cloud</div>
+        <div class="event">Day 2: AI & ML</div>
+        <div class="event">Day 3: DevOps & CI/CD</div>
+    </div>
+</section>
+
+<!-- LOCATION -->
+<section>
+    <h2>📍 Location</h2>
+    <p>Online Event</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Tech Conference | Built by Sakthi</p>
+</footer>
+
+</body>
+</html>
